@@ -1,0 +1,69 @@
+img{
+    
+}
+header{
+    background:linear-gradient(#2E8B57, #3CB371);
+    color:#FFFFFF;
+    margin:0;
+    text-align:center;
+    padding-top:1rem;
+    padding-bottom:1rem;
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    left:0;
+}
+body{
+    margin:0;
+    padding-top:100px;
+}
+h1{
+    font-weight:bold;
+    font-family:serif;
+    font-size:25px;
+}
+.intro{
+    list-style:none;
+    display:inline;
+    padding:10px;
+
+}
+
+
+
+h2{
+    margin:0;
+    font-family:sans-serif;
+}
+#home{
+    background-color:#DFF5E1;
+    color:#2E8B57;
+}
+#destinations{
+    background-color:#C7EFCF;
+    color:#228B22;
+}
+#contact{
+    background-color:#F6F7E6;
+    color:#556B27;
+}
+footer{
+    background-color:#2E8B57;
+    color:#ffffff;
+}
+a{
+    text-decoration: none;
+    color:white;
+    padding:14px 25px;
+}
+a:hover{
+    color:cornsilk;
+    text-decoration:underline;
+}
+p{
+    font-family:Georgia;
+}
+.button{
+    border: #F6F7E6;
+}
